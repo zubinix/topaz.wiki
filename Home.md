@@ -12,27 +12,27 @@ This framework is an attempt at reducing this complexity by handling 3 types of 
 ## Example
 The core method is **doBrowserAction()** in the **_WebBrowserDriver_** class
 
-``driver.doBrowserAction(d =>``  
-``{``  
-	``By sales_orders = By.Xpath(“//where the sales order button is”);``  
-	``IWebElement sales_orders_el = d.FindElement(sales_orders);``  
-	``sales_orders_el.Click();``  
-``},``  
-``actionDesc: "Click Sales Orders menu button",``  
-``sync: WebBrowserDriver.SyncMethodEnum.AJAX);``  
+    driver.doBrowserAction(d =>  
+    {  
+        By sales_orders = By.Xpath(“//where the sales order button is”);  
+        IWebElement sales_orders_el = d.FindElement(sales_orders);  
+        sales_orders_el.Click();  
+    },  
+    actionDesc: "Click Sales Orders menu button",  
+    sync: WebBrowserDriver.SyncMethodEnum.AJAX);  
 
 The code above will press the sales order button and then wait for 3 different waits (Network, DOM change, BUSY wait) to be completed.
 
 In pseudo code the wait looks like this:
 
-`Do  
-	If Network active; sleep(300ms); Go to start of loop...  
-	if DOM change; sleep(300ms); Go to start of loop...  
-	if BUSY wait detected; Go to start of loop...  
+    Do  
+        If Network active; sleep(300ms); Go to start of loop...  
+        if DOM change; sleep(300ms); Go to start of loop...  
+        if BUSY wait detected; Go to start of loop...  
   
-	// If none of the waits have occurred..  
-	sleep(300);  
-	Network wait || DOM change || BUSY wait? => Go to start of loop...  
-End`  
+        // If none of the waits have occurred...
+        sleep(300);  
+        Network wait || DOM change || BUSY wait? => Go to start of loop...  
+    End  
 
 
