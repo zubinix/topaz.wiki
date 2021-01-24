@@ -3,7 +3,7 @@ Modern web applications and the frameworks which drive them are quite complex an
 
 Browser automation has relied on performing an action on the web browser and then waiting a specific amount of time or for an element to appear or disappear before performing the next action on the web browser. To do this reliably is much harder than it seems since underlying events such as network calls and DOM rebuilds can take a long time and happen in an unpredictable order.
 
-This framework is an attempt at reducing this complexity by handling 3 types of waits transparently. It was developed with automation of _Microsoft Business Central_ and _Microsoft Dynamics NAV_.
+This framework is an attempt at reducing this complexity by handling 3 types of waits transparently. It was developed with automation of _Microsoft Business Central_ and _Microsoft Dynamics NAV_ in mind.
 
 * Network wait. Browser sends request to service.
 * DOM change wait. Often a rebuild after a network operation.
