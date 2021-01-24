@@ -9,6 +9,8 @@ This framework is an attempt at reducing this complexity by handling 3 types of 
 * DOM change wait. Often a rebuild after a network operation.
 * BUSY wait – Is a timer (using setTimeout) taking longer than it should? Could indicate other busy conditions, even system busy.
 
+More details on [[Synchronisation Mechanism|sync_mech]]
+
 ## Example
 The core method is **doBrowserAction()** in the **_WebBrowserDriver_** class
 
